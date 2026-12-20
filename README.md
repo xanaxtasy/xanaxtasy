@@ -1,9 +1,9 @@
 <p align="center">
-<img width="217px" height="122px" src="https://64.media.tumblr.com/tumblr_m66yeaWweq1rnbhyuo1_500.gifv">
+<img width="233px" height="200px" src="https://file.garden/aTN1R0deYkPxCX0D/lottiee.gifv">
 <p align="center">
   
 <div align="center">
-  <a href="https://rentry.co/xanaxtasy">rentry</a>　☣︎
+  <a href="https://rentry.co/xanaxtasy">rentry</a>　♡
 　<a href="https://xanaxtasy.atabook.org/">atabook</a>￴
 </div>
 　
