@@ -1,10 +1,10 @@
 <p align="center">
-<img width="233px" height="200px" src="https://file.garden/aTN1R0deYkPxCX0D/lottieangel.gif">
+<img width="140px" height="140px" src="https://i.pinimg.com/736x/76/20/ad/7620ad2dbf854909b873e4198d54b433.jpg">
 <p align="center">
   
 <div align="center">
-  <a href="https://rentry.co/xanaxtasy">rentry</a>　♡
-　<a href="https://xanaxtasy.atabook.org/">atabook</a>￴
+<a href="https://rentry.co/xanaxtasy">rentry</a>　♡　
+<a href="https://xanaxtasy.atabook.org/">atabook</a>￴
 </div>
 　
 <p align="center">
